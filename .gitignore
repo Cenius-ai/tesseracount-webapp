@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Local scratch output from scripted sessions
+*.out
+order.txt
+
+# Environments (TesseraCount has no dependencies, but keep these out anyway)
+.venv/
+venv/
+.env

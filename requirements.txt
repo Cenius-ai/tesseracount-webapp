@@ -1,0 +1,4 @@
+# TesseraCount has no third-party runtime dependencies: it is a single file
+# that imports only the Python standard library (math, sys, dataclasses).
+# `pip install -r requirements.txt` is a no-op on purpose; install.sh does not
+# run pip at all because there is nothing to install.
