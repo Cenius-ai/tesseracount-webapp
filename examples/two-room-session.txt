@@ -1,0 +1,17 @@
+Bathroom floor
+12
+10
+10
+10
+
+10
+y
+Kitchen floor
+10
+10
+10
+10
+
+
+n
+10
