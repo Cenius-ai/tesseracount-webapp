@@ -80,7 +80,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-The repository contains 24 files of Full-stack app source, organised under `examples/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
+The repository contains 14 files of Full-stack app source, organised under `examples/`. Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
